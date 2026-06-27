@@ -1,0 +1,39 @@
+{
+  "project_name": "منصة إدارة مشاريع الإبداع",
+  "project_type": "project_management",
+  "color_palette": "emerald-600 and teal-500",
+  "modules": [
+    "مشاريع",
+    "فريق",
+    "التقنيات"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_projects",
+    "project_details",
+    "team_members",
+    "technologies_used"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login"
+    ],
+    "user": [
+      "index",
+      "login",
+      "list_projects",
+      "project_details"
+    ],
+    "admin": [
+      "index",
+      "login",
+      "list_projects",
+      "project_details",
+      "team_members",
+      "technologies_used"
+    ]
+  }
+}
